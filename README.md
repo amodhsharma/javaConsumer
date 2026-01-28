@@ -32,3 +32,11 @@ Add new depenendency management
 and in application.properties, add 
 
 eureka.client.serviceUrl.defaultZone=http://localhost:8083/eureka
+
+
+CHANGES MADE ON 28TH JAN before push 
+change the type of variable studentId from long to int 
+changes version of springboot to 3.5.9
+Removed an extra bean RestTemplate initialisation from JavaConsumerApplication.java
+Removed hardcoding from producerBase Url in the Controller
+changed spring.application.name to match that which is produced in Eureka

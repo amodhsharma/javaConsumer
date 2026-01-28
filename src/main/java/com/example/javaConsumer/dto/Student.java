@@ -4,7 +4,7 @@ package com.example.javaConsumer.dto;
 // wont have entity and no need to mention primary id, its only work is to relay information 
 public class Student {
     private String studentName;
-    private Long studentId;
+    private int studentId;
     private int studentAge;
     private String fatherName;
 
@@ -16,11 +16,11 @@ public class Student {
         this.studentName = studentName;
     }
 
-    public Long getStudentId() {
+    public int getStudentId() {
         return studentId;
     }
 
-    public void setStudentId(Long studentId) {
+    public void setStudentId(int studentId) {
         this.studentId = studentId;
     }
 

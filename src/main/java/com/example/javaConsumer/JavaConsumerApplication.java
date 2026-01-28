@@ -11,9 +11,4 @@ public class JavaConsumerApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(JavaConsumerApplication.class, args);
 	}
-
-		@Bean
-	public RestTemplate createObject() {
-		return new RestTemplate();
-	}
 }
